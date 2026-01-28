@@ -12,7 +12,7 @@ import smtplib
 from email.mime.text import MIMEText
 app = Flask(__name__)
 app.secret_key = "nikhil@16421"
-GOOGLE_API_KEY = "AIzaSyCrywr3G470nJtgfiTD0v609sJINccqBJM"
+GOOGLE_API_KEY = "AIzaSy"
 # ===================== GEMINI CONFIG =====================
 genai.configure(api_key=GOOGLE_API_KEY)
 model = genai.GenerativeModel("gemini-2.5-flash")
@@ -876,3 +876,4 @@ def cancel_order(order_id):
 # ===================== RUN =====================
 if __name__ == "__main__":
     app.run(port=5050, debug=True)
+
