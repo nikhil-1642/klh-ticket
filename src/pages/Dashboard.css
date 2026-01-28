@@ -1,0 +1,136 @@
+/* Dashboard Container */
+.dashboard-container {
+  padding: 30px;
+  max-width: 1200px;
+  margin: auto;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.dashboard-container h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #2c3e50;
+}
+
+/* Buttons Section */
+.dashboard-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 40px;
+}
+
+.dashboard-buttons button {
+  padding: 12px 22px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  color: #fff;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.raise-ticket-btn {
+  background-color: #3498db;
+}
+
+.my-tickets-btn {
+  background-color: #9b59b6;
+}
+
+.my-orders-btn {
+  background-color: #27ae60;
+}
+
+.dashboard-buttons button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* Grid Layout */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+/* Card */
+.grid-card {
+  background: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.grid-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
+}
+
+/* Image */
+.grid-image {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  background-color: #f4f4f4;
+}
+
+/* Card Info */
+.grid-info {
+  padding: 16px;
+}
+
+.grid-info h3 {
+  margin: 0 0 10px;
+  color: #2c3e50;
+}
+
+.grid-info p {
+  margin: 6px 0;
+  font-size: 14px;
+  color: #555;
+}
+
+.date-added {
+  margin-top: 10px;
+  color: #888;
+}
+
+/* Buy Button */
+.buy-btn {
+  margin-top: 15px;
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  cursor: pointer;
+  background-color: #e67e22;
+  color: white;
+  transition: background-color 0.2s ease;
+}
+
+.buy-btn:hover {
+  background-color: #d35400;
+}
+
+.buy-btn:disabled {
+  background-color: #bdc3c7;
+  cursor: not-allowed;
+}
+
+/* Responsive tweaks */
+@media (max-width: 600px) {
+  .dashboard-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .dashboard-buttons button {
+    width: 100%;
+    max-width: 280px;
+  }
+}

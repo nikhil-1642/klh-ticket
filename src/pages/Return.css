@@ -1,0 +1,86 @@
+/* Return.css */
+
+.return-container {
+  max-width: 600px;
+  margin: 30px auto;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background-color: #fafafa;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  font-family: Arial, sans-serif;
+}
+
+.return-container h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.return-container p {
+  margin-bottom: 15px;
+  color: #555;
+}
+
+.reasons-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.reason-item {
+  padding: 10px 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+  background-color: #fff;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.reason-item input[type="radio"] {
+  transform: scale(1.2);
+  cursor: pointer;
+}
+
+.reason-item:hover {
+  background-color: #f0f0f0;
+  border-color: #999;
+}
+
+.submit-btn,
+.back-btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-right: 10px;
+  transition: 0.2s;
+}
+
+.submit-btn {
+  background-color: #4caf50;
+  color: #fff;
+}
+
+.submit-btn:disabled {
+  background-color: #9ccc9c;
+  cursor: not-allowed;
+}
+
+.submit-btn:hover:not(:disabled) {
+  background-color: #45a049;
+}
+
+.back-btn {
+  background-color: #ccc;
+  color: #333;
+}
+
+.back-btn:hover {
+  background-color: #bbb;
+}

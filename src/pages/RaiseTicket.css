@@ -1,0 +1,144 @@
+/* ===== ROOT CONTAINER ===== */
+.raise-ticket-container {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 20px;
+  font-family: "Inter", "Noto Sans Telugu", "Noto Sans Devanagari", sans-serif;
+  background: #f9fafb;
+}
+
+/* ===== LANGUAGE SELECT ===== */
+.raise-ticket-container select {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  background: #fff;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+/* ===== MAIN HEADING ===== */
+.raise-ticket-container h1 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 26px;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 24px;
+}
+
+/* ===== CATEGORY / ISSUE LIST ===== */
+.raise-ticket-container > div {
+  margin-bottom: 12px;
+}
+
+/* ===== PRIMARY BUTTONS ===== */
+.raise-ticket-container .submit-btn {
+  width: 100%;
+  padding: 14px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 12px;
+
+  background: #ffffff;   /* light background */
+  color: #111827;        /* black text */
+
+  border: 2px solid #111827;
+  box-shadow: none;      /* override default shadow */
+}
+
+
+.raise-ticket-container button:hover {
+  background: #eef2ff;
+  transform: translateY(-1px);
+}
+
+/* ===== CATEGORY / ISSUE ROW ===== */
+.raise-ticket-container div > button:first-child {
+  width: calc(100% - 46px);
+  text-align: left;
+}
+
+/* ===== SPEAKER BUTTON ===== */
+.raise-ticket-container div > button:last-child {
+  width: 40px;
+  margin-left: 6px;
+  background: #eef2ff;
+  font-size: 18px;
+}
+
+.raise-ticket-container div > button:last-child:hover {
+  background: #c7d2fe;
+}
+
+/* ===== STEP 3 FINAL ===== */
+.final-step {
+  margin-top: 30px;
+}
+
+/* ===== FINAL HEADING ===== */
+.final-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 22px;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 20px;
+}
+
+/* ===== FINAL BOX ===== */
+.final-box {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 18px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.06);
+  margin-bottom: 24px;
+}
+
+.final-box p {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 15px;
+  margin-bottom: 12px;
+  color: #374151;
+}
+
+.final-box strong {
+  font-weight: 600;
+  color: #111827;
+}
+
+/* ===== FINAL BOX SPEAKER ===== */
+.final-box button {
+  margin-left: 12px;
+  padding: 6px 10px;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.submit-btn {
+  background: #eef2ff;
+  color: #111827;
+  border: none;
+}
+
+
+
+
+/* ===== MOBILE OPTIMIZATION ===== */
+@media (max-width: 600px) {
+  .raise-ticket-container {
+    padding: 16px;
+  }
+
+  .raise-ticket-container h1 {
+    font-size: 22px;
+  }
+
+  .final-heading {
+    font-size: 20px;
+  }
+}

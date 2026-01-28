@@ -1,0 +1,192 @@
+/* ---------- CSS VARIABLES ---------- */
+:root {
+  --bg-page: #f4f6f8;
+  --card-bg: #ffffff;
+  --primary: #2563eb;
+  --success: #16a34a;
+  --text-main: #111827;
+  --text-muted: #6b7280;
+  --border-light: #e5e7eb;
+  --radius-lg: 16px;
+  --radius-md: 12px;
+  --shadow-soft: 0 12px 28px rgba(0, 0, 0, 0.08);
+}
+
+/* ---------- PAGE CONTAINER ---------- */
+.buy-container {
+  min-height: 100vh;
+  background: var(--bg-page);
+  padding: 40px 20px 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.buy-container h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--text-main);
+  margin-bottom: 24px;
+  letter-spacing: -0.4px;
+}
+
+/* ---------- CARD ---------- */
+.buy-card {
+  width: 100%;
+  max-width: 900px;
+  background: var(--card-bg);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-soft);
+  padding: 24px;
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 28px;
+}
+
+/* ---------- IMAGE ---------- */
+.buy-image {
+  width: 100%;
+  height: 520px;
+  object-fit: cover;
+  border-radius: var(--radius-md);
+}
+
+/* ---------- INFO SECTION ---------- */
+.buy-info h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--text-main);
+  margin-bottom: 10px;
+}
+
+.buy-info p {
+  margin: 6px 0;
+  font-size: 0.95rem;
+  color: var(--text-main);
+}
+
+.buy-info p b {
+  font-weight: 600;
+  color: #374151;
+}
+
+/* ---------- FORM GROUPS ---------- */
+.quantity-input,
+.payment-input,
+.status-input {
+  margin: 18px 0;
+}
+
+.quantity-input label,
+.payment-input label,
+.status-input label {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  margin-bottom: 6px;
+}
+
+/* ---------- INPUTS ---------- */
+.quantity-input input,
+.payment-input select,
+.status-input select {
+  width: 100%;
+  max-width: 220px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--border-light);
+  font-size: 0.95rem;
+  outline: none;
+  transition: border 0.2s ease;
+}
+
+.quantity-input input:focus,
+.payment-input select:focus,
+.status-input select:focus {
+  border-color: var(--primary);
+}
+
+/* ---------- PRICE SUMMARY ---------- */
+.buy-info p:last-of-type {
+  margin-bottom: 16px;
+}
+
+.buy-info p b {
+  margin-right: 4px;
+}
+
+/* ---------- BUTTONS ---------- */
+.confirm-btn {
+  width: 100%;
+  max-width: 280px;
+  margin-top: 20px;
+  padding: 14px;
+  background: var(--success);
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.confirm-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(22, 163, 74, 0.3);
+}
+
+.confirm-btn:disabled {
+  background: #cbd5e1;
+  cursor: not-allowed;
+  box-shadow: none;
+  transform: none;
+}
+
+/* ---------- BACK BUTTON ---------- */
+.back-btn {
+  margin-top: 12px;
+  background: transparent;
+  border: none;
+  color: var(--primary);
+  font-size: 0.9rem;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.back-btn:hover {
+  text-decoration: underline;
+}
+
+/* ---------- THANK YOU STATE ---------- */
+.buy-card h1 {
+  color: var(--success);
+  font-size: 2rem;
+}
+
+.buy-card p {
+  color: var(--text-muted);
+  font-size: 1rem;
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 768px) {
+  .buy-card {
+    grid-template-columns: 1fr;
+    padding: 20px;
+  }
+
+  .buy-image {
+    height: 240px;
+  }
+
+  .buy-container h1 {
+    font-size: 1.6rem;
+    text-align: center;
+  }
+
+  .confirm-btn {
+    max-width: 100%;
+  }
+}

@@ -1,0 +1,125 @@
+.order-details-container {
+  padding: 20px;
+}
+
+.order-summary {
+  padding: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  margin-bottom: 30px;
+  background: #fafafa;
+}
+
+/* Status Steps Container */
+.status-steps {
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+
+/* Horizontal line behind steps */
+.status-steps::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: #ddd;
+  z-index: 0;
+  transform: translateY(-50%);
+}
+
+/* Each step */
+.status-step {
+  padding: 10px 15px;
+  border-radius: 20px;
+  background: #ddd;
+  text-transform: capitalize;
+  z-index: 1;
+  position: relative;
+  flex: 1;
+  text-align: center;
+  color: #555;
+}
+
+/* Active/Completed Step */
+.status-step.active {
+  background: #4caf50;
+  color: white;
+  font-weight: bold;
+}
+
+/* Add green line connecting active steps */
+.status-step.active::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  right: -50%;
+  height: 4px;
+  background: #4caf50;
+  z-index: 0;
+  transform: translateY(-50%);
+}
+
+/* Remove line for last step */
+.status-step:last-child::after {
+  display: none;
+}
+.order-image {
+  width: 100%;
+  max-width: 300px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+.order-summary {
+  position: relative;
+}
+
+.order-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.help-btn {
+  padding: 8px 14px;
+  background-color: #2d7ff9;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.help-btn:hover {
+  background-color: #1c66d6;
+}
+.top-right-nav {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  display: flex;
+  gap: 10px;
+}
+
+.top-right-nav button {
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.2s ease-in-out;
+}
+
+.top-right-nav button:hover {
+  background-color: #0056b3;
+}

@@ -1,0 +1,145 @@
+/* ================= ROOT CONTAINER ================= */
+.raise-ticket-container {
+  max-width: 720px;
+  margin: 40px auto;
+  padding: 24px;
+  font-family: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* ================= LANGUAGE SELECT ================= */
+.raise-ticket-container select {
+  width: 160px;
+  padding: 8px 10px;
+  margin-bottom: 20px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  background: #f9f9f9;
+  cursor: pointer;
+}
+
+/* ================= HEADINGS ================= */
+.raise-ticket-container h1 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 24px;
+  margin-bottom: 24px;
+}
+
+.raise-ticket-container h2 {
+  font-size: 20px;
+  margin-bottom: 16px;
+}
+
+/* ================= SPEAK BUTTON ================= */
+.raise-ticket-container button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-size: 16px;
+}
+
+.raise-ticket-container button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* ================= CATEGORY & ISSUE LIST ================= */
+.raise-ticket-container > div {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+/* Main clickable option */
+.raise-ticket-container > div > button:first-child {
+  flex: 1;
+  padding: 14px 16px;
+  text-align: left;
+  border-radius: 8px;
+  border: 1px solid #e1e1e1;
+  background: #f7f8fa;
+  font-size: 15px;
+  transition: all 0.2s ease;
+}
+
+.raise-ticket-container > div > button:first-child:hover {
+  background: #eef3ff;
+  border-color: #4f7cff;
+}
+
+/* Speaker icon */
+.raise-ticket-container > div > button:last-child {
+  font-size: 18px;
+}
+
+/* ================= FINAL STEP ================= */
+.final-step {
+  margin-top: 20px;
+}
+
+.final-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+/* ================= SUMMARY BOX ================= */
+.final-box {
+  background: #f5f7fb;
+  border: 1px solid #dbe2ff;
+  border-radius: 10px;
+  padding: 16px;
+  margin-bottom: 20px;
+}
+
+.final-box p {
+  margin: 8px 0;
+  font-size: 14.5px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* ================= SUBMIT BUTTON ================= */
+.submit-btn {
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(135deg, #4f7cff, #6a5cff);
+  color: #ffffff;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.submit-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 18px rgba(79, 124, 255, 0.3);
+}
+
+/* ================= MOBILE RESPONSIVE ================= */
+@media (max-width: 600px) {
+  .raise-ticket-container {
+    margin: 16px;
+    padding: 16px;
+  }
+
+  .raise-ticket-container h1 {
+    font-size: 20px;
+  }
+
+  .raise-ticket-container > div > button:first-child {
+    font-size: 14px;
+    padding: 12px;
+  }
+
+  .submit-btn {
+    font-size: 15px;
+  }
+}

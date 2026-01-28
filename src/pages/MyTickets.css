@@ -1,0 +1,83 @@
+/* MyTickets.css */
+
+.my-tickets-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #fdfdfd;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.my-tickets-container h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.my-tickets-container button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  margin-bottom: 15px;
+  transition: 0.2s;
+}
+
+.my-tickets-container button:hover {
+  background-color: #0056b3;
+}
+
+.tickets-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+.tickets-table th, .tickets-table td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+}
+
+.tickets-table th {
+  background-color: #f4f4f4;
+  color: #555;
+}
+
+.tickets-table tr:hover {
+  background-color: #f1f7ff;
+}
+
+.tickets-table tr {
+  transition: background-color 0.2s;
+}
+
+.tickets-table td {
+  color: #333;
+}
+
+/* Optional: Status color coding */
+.tickets-table td.status-open {
+  color: orange;
+  font-weight: bold;
+}
+
+.tickets-table td.status-resolved {
+  color: green;
+  font-weight: bold;
+}
+
+.tickets-table td.status-pending {
+  color: #007bff;
+  font-weight: bold;
+}
+
+/* Make rows clickable */
+.tickets-table tr {
+  cursor: pointer;
+}
